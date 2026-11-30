@@ -1148,6 +1148,13 @@
   "name": "ALPHA & OMEGA SEMICONDUCTOR Ltd",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-11-30",
+    "acc": "0001950047-26-011621",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "4",
     "date": "2026-11-19",
     "acc": "0001628280-26-075067",
@@ -1419,13 +1426,6 @@
     "acc": "0001628280-26-036872",
     "doc": "xslF345X06/wk-form4_1779307284.xml",
     "desc": "FORM 4"
-   },
-   {
-    "form": "144",
-    "date": "2026-05-18",
-    "acc": "0001950047-26-004659",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
@@ -1433,6 +1433,20 @@
   "cik": "0000820313",
   "name": "AMPHENOL CORP /DE/",
   "filings": [
+   {
+    "form": "144",
+    "date": "2026-11-30",
+    "acc": "0001950047-26-011606",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
+    "form": "4",
+    "date": "2026-11-30",
+    "acc": "0001104659-26-132798",
+    "doc": "xslF345X06/tm2630864-1_4seq1.xml",
+    "desc": "OWNERSHIP DOCUMENT"
+   },
    {
     "form": "144",
     "date": "2026-11-27",
@@ -1698,20 +1712,6 @@
     "acc": "0001104659-26-066896",
     "doc": "xslF345X06/tm2615640-3_4seq1.xml",
     "desc": "OWNERSHIP DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-05-27",
-    "acc": "0001104659-26-066893",
-    "doc": "xslF345X06/tm2615640-2_4seq1.xml",
-    "desc": "OWNERSHIP DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-05-27",
-    "acc": "0001104659-26-066890",
-    "doc": "xslF345X06/tm2615640-1_4seq1.xml",
-    "desc": "OWNERSHIP DOCUMENT"
    }
   ]
  },
@@ -1719,6 +1719,13 @@
   "cik": "0000007536",
   "name": "ARROW ELECTRONICS, INC.",
   "filings": [
+   {
+    "form": "144",
+    "date": "2026-11-30",
+    "acc": "0001959173-26-008389",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
    {
     "form": "4",
     "date": "2026-11-24",
@@ -1989,13 +1996,6 @@
     "form": "4",
     "date": "2026-05-18",
     "acc": "0000007536-26-000107",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-05-18",
-    "acc": "0000007536-26-000105",
     "doc": "xslF345X06/form4.xml",
     "desc": "PRIMARY DOCUMENT"
    }
@@ -7154,6 +7154,13 @@
   "name": "Meta Platforms, Inc.",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-11-30",
+    "acc": "0001921094-26-001260",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "4",
     "date": "2026-11-25",
     "acc": "0000950103-26-018246",
@@ -7425,13 +7432,6 @@
     "acc": "0001974078-26-000395",
     "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
-   },
-   {
-    "form": "DEFA14C",
-    "date": "2026-11-02",
-    "acc": "0001628280-26-068939",
-    "doc": "meta2026informationstateme.htm",
-    "desc": "DEFA14C"
    }
   ]
  },
@@ -8012,6 +8012,13 @@
   "name": "MACOM Technology Solutions Holdings, Inc.",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-11-30",
+    "acc": "0000904454-26-000644",
+    "doc": "xslF345X06/edgar.xml",
+    "desc": "PRIMARY DOCUMENT"
+   },
+   {
     "form": "4/A",
     "date": "2026-11-20",
     "acc": "0000904454-26-000638",
@@ -8283,13 +8290,6 @@
     "acc": "0000904454-26-000476",
     "doc": "xslF345X06/edgar.xml",
     "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "144",
-    "date": "2026-08-28",
-    "acc": "0001950047-26-008812",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
@@ -8297,6 +8297,13 @@
   "cik": "0001513845",
   "name": "Nebius Group N.V.",
   "filings": [
+   {
+    "form": "144",
+    "date": "2026-11-30",
+    "acc": "0001973379-26-000384",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
    {
     "form": "4",
     "date": "2026-11-20",
@@ -8567,13 +8574,6 @@
     "form": "4",
     "date": "2026-09-03",
     "acc": "0001513845-26-000100",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-09-03",
-    "acc": "0001513845-26-000098",
     "doc": "xslF345X06/form4.xml",
     "desc": "PRIMARY DOCUMENT"
    }
@@ -10300,6 +10300,13 @@
   "name": "Rigetti Computing, Inc.",
   "filings": [
    {
+    "form": "8-K",
+    "date": "2026-11-30",
+    "acc": "0001104659-26-132638",
+    "doc": "tm2630817d1_8k.htm",
+    "desc": "FORM 8-K"
+   },
+   {
     "form": "144",
     "date": "2026-11-20",
     "acc": "0001967940-26-000060",
@@ -10569,13 +10576,6 @@
     "form": "4",
     "date": "2026-06-01",
     "acc": "0001123292-26-000777",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "4",
-    "date": "2026-06-01",
-    "acc": "0001123292-26-000776",
     "doc": "xslF345X06/form4.xml",
     "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
    }
@@ -10872,6 +10872,13 @@
   "name": "SITIME Corp",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-11-30",
+    "acc": "0001950047-26-011610",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "4",
     "date": "2026-11-24",
     "acc": "0002014208-26-000012",
@@ -11143,13 +11150,6 @@
     "acc": "0002012383-26-003089",
     "doc": "xslSCHEDULE_13G_X02/primary_doc.xml",
     "desc": ""
-   },
-   {
-    "form": "3",
-    "date": "2026-07-09",
-    "acc": "0000905148-26-003217",
-    "doc": "xslF345X06/form3.xml",
-    "desc": "FORM 3"
    }
   ]
  },
