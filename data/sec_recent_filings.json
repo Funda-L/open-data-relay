@@ -290,6 +290,13 @@
   "name": "ANALOG DEVICES INC",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0002009110-26-000013",
+    "doc": "xslF345X06/wk-form4_1796247106.xml",
+    "desc": "FORM 4"
+   },
+   {
     "form": "144",
     "date": "2026-12-01",
     "acc": "0001959173-26-008437",
@@ -561,13 +568,6 @@
     "acc": "0002009110-26-000005",
     "doc": "xslF345X06/wk-form4_1787862477.xml",
     "desc": "FORM 4"
-   },
-   {
-    "form": "144",
-    "date": "2026-08-27",
-    "acc": "0001959173-26-006480",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
@@ -575,6 +575,13 @@
   "cik": "0001736297",
   "name": "Astera Labs, Inc.",
   "filings": [
+   {
+    "form": "144",
+    "date": "2026-12-02",
+    "acc": "0001973251-26-000045",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
    {
     "form": "144",
     "date": "2026-12-01",
@@ -845,13 +852,6 @@
     "form": "144",
     "date": "2026-07-01",
     "acc": "0001950047-26-006792",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-07-01",
-    "acc": "0001950047-26-006789",
     "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
    }
@@ -1435,6 +1435,20 @@
   "filings": [
    {
     "form": "144",
+    "date": "2026-12-02",
+    "acc": "0001950047-26-011773",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
+    "form": "144",
+    "date": "2026-12-02",
+    "acc": "0001950047-26-011770",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
+    "form": "144",
     "date": "2026-11-30",
     "acc": "0001950047-26-011606",
     "doc": "xsl144X01/primary_doc.xml",
@@ -1698,20 +1712,6 @@
     "acc": "0001104659-26-066900",
     "doc": "xslF345X06/tm2615640-5_4seq1.xml",
     "desc": "OWNERSHIP DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-05-27",
-    "acc": "0001104659-26-066898",
-    "doc": "xslF345X06/tm2615640-4_4seq1.xml",
-    "desc": "OWNERSHIP DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-05-27",
-    "acc": "0001104659-26-066896",
-    "doc": "xslF345X06/tm2615640-3_4seq1.xml",
-    "desc": "OWNERSHIP DOCUMENT"
    }
   ]
  },
@@ -1719,6 +1719,20 @@
   "cik": "0000007536",
   "name": "ARROW ELECTRONICS, INC.",
   "filings": [
+   {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0000007536-26-000164",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "PRIMARY DOCUMENT"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0000007536-26-000162",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "PRIMARY DOCUMENT"
+   },
    {
     "form": "144",
     "date": "2026-12-01",
@@ -1982,20 +1996,6 @@
     "form": "4",
     "date": "2026-05-21",
     "acc": "0000007536-26-000111",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "144",
-    "date": "2026-05-20",
-    "acc": "0001959173-26-003802",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-05-18",
-    "acc": "0000007536-26-000109",
     "doc": "xslF345X06/form4.xml",
     "desc": "PRIMARY DOCUMENT"
    }
@@ -2293,6 +2293,13 @@
   "filings": [
    {
     "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001193125-26-485609",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
     "date": "2026-11-17",
     "acc": "0001193125-26-465823",
     "doc": "xslF345X06/ownership.xml",
@@ -2563,13 +2570,6 @@
     "acc": "0001193125-26-350807",
     "doc": "xslSCHEDULE_13G_X02/primary_doc.xml",
     "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-08-13",
-    "acc": "0001950047-26-008089",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
@@ -2577,6 +2577,62 @@
   "cik": "0001030894",
   "name": "CELESTICA INC",
   "filings": [
+   {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001193125-26-485319",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001193125-26-485316",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001193125-26-485313",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001193125-26-485309",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001193125-26-485302",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001193125-26-485296",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001193125-26-485282",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001193125-26-485275",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
    {
     "form": "4",
     "date": "2026-11-05",
@@ -2800,62 +2856,6 @@
     "acc": "0001104659-26-091209",
     "doc": "tm2621135d1_424b5.htm",
     "desc": "424B5"
-   },
-   {
-    "form": "4",
-    "date": "2026-08-03",
-    "acc": "0001193125-26-330957",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-08-03",
-    "acc": "0001193125-26-330950",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "144",
-    "date": "2026-07-31",
-    "acc": "0001193125-26-328915",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-07-31",
-    "acc": "0001959173-26-005489",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "10-Q",
-    "date": "2026-07-27",
-    "acc": "0001030894-26-000044",
-    "doc": "cls-20260630.htm",
-    "desc": "10-Q"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-07-27",
-    "acc": "0001030894-26-000043",
-    "doc": "cls-20260727.htm",
-    "desc": "8-K"
-   },
-   {
-    "form": "3",
-    "date": "2026-07-14",
-    "acc": "0001193125-26-303192",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "3"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-07-06",
-    "acc": "0001030894-26-000038",
-    "doc": "cls-20260706.htm",
-    "desc": "8-K"
    }
   ]
  },
@@ -2863,6 +2863,13 @@
   "cik": "0001807794",
   "name": "Credo Technology Group Holding Ltd",
   "filings": [
+   {
+    "form": "10-Q",
+    "date": "2026-12-02",
+    "acc": "0001628280-26-076748",
+    "doc": "crdo-20261031.htm",
+    "desc": "10-Q"
+   },
    {
     "form": "8-K",
     "date": "2026-12-01",
@@ -3135,13 +3142,6 @@
     "acc": "0001628280-26-060111",
     "doc": "crdo-20260801.htm",
     "desc": "10-Q"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-09-01",
-    "acc": "0001628280-26-059795",
-    "doc": "crdo-20260901.htm",
-    "desc": "8-K"
    }
   ]
  },
@@ -4008,6 +4008,13 @@
   "name": "DIODES INC /DEL/",
   "filings": [
    {
+    "form": "8-K",
+    "date": "2026-12-02",
+    "acc": "0001193125-26-485229",
+    "doc": "diod-20261202.htm",
+    "desc": "8-K"
+   },
+   {
     "form": "4",
     "date": "2026-11-20",
     "acc": "0001193125-26-470699",
@@ -4279,13 +4286,6 @@
     "acc": "0001950047-26-005114",
     "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-05-21",
-    "acc": "0001848176-26-000004",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
    }
   ]
  },
@@ -4580,6 +4580,20 @@
   "name": "Alphabet Inc.",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001193125-26-485643",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001193125-26-485640",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
     "form": "144",
     "date": "2026-12-01",
     "acc": "0001921094-26-001265",
@@ -4844,20 +4858,6 @@
     "acc": "0001921094-26-001058",
     "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-09-29",
-    "acc": "0001193125-26-408019",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-09-29",
-    "acc": "0001193125-26-408016",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
    }
   ]
  },
@@ -7154,6 +7154,13 @@
   "name": "Meta Platforms, Inc.",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0000950103-26-018755",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "FORM 4"
+   },
+   {
     "form": "144",
     "date": "2026-11-30",
     "acc": "0001921094-26-001260",
@@ -7425,13 +7432,6 @@
     "acc": "0001193125-26-444440",
     "doc": "d135326d424b5.htm",
     "desc": "424B5"
-   },
-   {
-    "form": "144",
-    "date": "2026-11-02",
-    "acc": "0001974078-26-000395",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
@@ -7439,6 +7439,13 @@
   "cik": "0001280452",
   "name": "MONOLITHIC POWER SYSTEMS, INC.",
   "filings": [
+   {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001214659-26-015036",
+    "doc": "xslF345X06/marketforms-74474.xml",
+    "desc": "PRIMARY DOCUMENT"
+   },
    {
     "form": "144",
     "date": "2026-12-01",
@@ -7710,13 +7717,6 @@
     "date": "2026-07-15",
     "acc": "0001950047-26-007138",
     "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "SCHEDULE 13G",
-    "date": "2026-07-15",
-    "acc": "0000914208-26-000222",
-    "doc": "xslSCHEDULE_13G_X01/primary_doc.xml",
     "desc": ""
    }
   ]
@@ -8298,6 +8298,27 @@
   "name": "Nebius Group N.V.",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-03",
+    "acc": "0001513845-26-000160",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "PRIMARY DOCUMENT"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-03",
+    "acc": "0001513845-26-000158",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "PRIMARY DOCUMENT"
+   },
+   {
+    "form": "SCHEDULE 13G",
+    "date": "2026-12-02",
+    "acc": "0001595888-26-000174",
+    "doc": "xslSCHEDULE_13G_X02/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "144",
     "date": "2026-12-01",
     "acc": "0001950047-26-011688",
@@ -8555,27 +8576,6 @@
     "acc": "0001513845-26-000108",
     "doc": "xslF345X06/form4.xml",
     "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-09-03",
-    "acc": "0001513845-26-000106",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-09-03",
-    "acc": "0001513845-26-000104",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-09-03",
-    "acc": "0001513845-26-000102",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
    }
   ]
  },
@@ -8583,6 +8583,13 @@
   "cik": "0000932696",
   "name": "INSIGHT ENTERPRISES INC",
   "filings": [
+   {
+    "form": "8-K",
+    "date": "2026-12-02",
+    "acc": "0000932696-26-000093",
+    "doc": "nsit-20261202.htm",
+    "desc": "8-K"
+   },
    {
     "form": "8-K",
     "date": "2026-11-19",
@@ -8853,13 +8860,6 @@
     "form": "4",
     "date": "2026-05-15",
     "acc": "0001193125-26-226897",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-05-15",
-    "acc": "0001193125-26-226877",
     "doc": "xslF345X06/ownership.xml",
     "desc": "4"
    }
@@ -9156,6 +9156,13 @@
   "name": "ON SEMICONDUCTOR CORP",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-12-02",
+    "acc": "0001950047-26-011771",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "8-K",
     "date": "2026-11-12",
     "acc": "0001140361-26-043431",
@@ -9425,13 +9432,6 @@
     "form": "4",
     "date": "2026-05-18",
     "acc": "0001225208-26-005451",
-    "doc": "xslF345X06/doc4.xml",
-    "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-05-18",
-    "acc": "0001225208-26-005450",
     "doc": "xslF345X06/doc4.xml",
     "desc": ""
    }
@@ -10872,6 +10872,13 @@
   "name": "SITIME Corp",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001688236-26-000019",
+    "doc": "xslF345X06/wk-form4_1796258500.xml",
+    "desc": "FORM 4"
+   },
+   {
     "form": "144",
     "date": "2026-11-30",
     "acc": "0001950047-26-011610",
@@ -11141,13 +11148,6 @@
     "form": "SCHEDULE 13G/A",
     "date": "2026-07-31",
     "acc": "0002100121-26-000960",
-    "doc": "xslSCHEDULE_13G_X02/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "SCHEDULE 13G/A",
-    "date": "2026-07-30",
-    "acc": "0002012383-26-003089",
     "doc": "xslSCHEDULE_13G_X02/primary_doc.xml",
     "desc": ""
    }
@@ -12303,6 +12303,13 @@
   "filings": [
    {
     "form": "4",
+    "date": "2026-12-02",
+    "acc": "0001193125-26-485056",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
     "date": "2026-11-18",
     "acc": "0001193125-26-466855",
     "doc": "xslF345X06/ownership.xml",
@@ -12571,13 +12578,6 @@
     "form": "4",
     "date": "2026-07-01",
     "acc": "0001193125-26-291817",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-06-30",
-    "acc": "0001193125-26-290693",
     "doc": "xslF345X06/ownership.xml",
     "desc": "4"
    }
