@@ -5724,6 +5724,13 @@
   "name": "Ingram Micro Holding Corp",
   "filings": [
    {
+    "form": "424B7",
+    "date": "2026-12-04",
+    "acc": "0001628280-26-077312",
+    "doc": "ingrammicro-fixedofferingp.htm",
+    "desc": "424B7"
+   },
+   {
     "form": "SCHEDULE 13G/A",
     "date": "2026-11-16",
     "acc": "0001104659-26-128405",
@@ -5995,13 +6002,6 @@
     "acc": "0001897762-26-000006",
     "doc": "ingm-20260328.htm",
     "desc": "10-Q"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-04-30",
-    "acc": "0001897762-26-000005",
-    "doc": "ingm-20260430.htm",
-    "desc": "8-K"
    }
   ]
  },
@@ -11444,6 +11444,13 @@
   "name": "SEMTECH CORP",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-12-04",
+    "acc": "0001959173-26-008580",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "10-Q",
     "date": "2026-11-24",
     "acc": "0000088941-26-000048",
@@ -11715,13 +11722,6 @@
     "acc": "0002012383-26-003147",
     "doc": "xslSCHEDULE_13G_X02/primary_doc.xml",
     "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-07-24",
-    "acc": "0001628280-26-049581",
-    "doc": "xslF345X06/wk-form4_1784923289.xml",
-    "desc": "FORM 4"
    }
   ]
  },
