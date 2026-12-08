@@ -4866,6 +4866,76 @@
   "name": "Hewlett Packard Enterprise Co",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001548933-26-000002",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001700118-26-000007",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001656326-26-000006",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001812556-26-000006",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001655286-26-000002",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0002060058-26-000002",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001788574-26-000004",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001584883-26-000008",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001648401-26-000013",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001560849-26-000018",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
     "form": "8-K",
     "date": "2026-11-23",
     "acc": "0001645590-26-000097",
@@ -5072,76 +5142,6 @@
     "form": "4",
     "date": "2026-07-07",
     "acc": "0001560849-26-000007",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "4",
-    "date": "2026-07-02",
-    "acc": "0001023219-26-000013",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "4",
-    "date": "2026-07-02",
-    "acc": "0001166598-26-000010",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "4",
-    "date": "2026-07-02",
-    "acc": "0001655996-26-000012",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "4",
-    "date": "2026-07-02",
-    "acc": "0001233171-26-000010",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "4",
-    "date": "2026-06-23",
-    "acc": "0001584883-26-000003",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "144",
-    "date": "2026-06-22",
-    "acc": "0001628280-26-044615",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "11-K",
-    "date": "2026-06-16",
-    "acc": "0001645590-26-000067",
-    "doc": "hpe-20260616.htm",
-    "desc": "11-K"
-   },
-   {
-    "form": "4",
-    "date": "2026-06-04",
-    "acc": "0001233171-26-000008",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "144",
-    "date": "2026-06-03",
-    "acc": "0001968582-26-000525",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-06-03",
-    "acc": "0001655996-26-000009",
     "doc": "xslF345X06/form4.xml",
     "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
    }
@@ -5724,6 +5724,13 @@
   "name": "Ingram Micro Holding Corp",
   "filings": [
    {
+    "form": "8-K",
+    "date": "2026-12-07",
+    "acc": "0001628280-26-077728",
+    "doc": "ingm-20261203.htm",
+    "desc": "8-K"
+   },
+   {
     "form": "424B7",
     "date": "2026-12-04",
     "acc": "0001628280-26-077452",
@@ -5995,13 +6002,6 @@
     "acc": "0001628280-26-030611",
     "doc": "ingram-preliminaryprospect.htm",
     "desc": "424B3"
-   },
-   {
-    "form": "S-3ASR",
-    "date": "2026-05-05",
-    "acc": "0001628280-26-030478",
-    "doc": "ingrammicro-sx3asr.htm",
-    "desc": "S-3ASR"
    }
   ]
  },
@@ -6583,6 +6583,118 @@
   "filings": [
    {
     "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001872974-26-000023",
+    "doc": "xslF345X06/wk-form4_1796679032.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001525175-26-000014",
+    "doc": "xslF345X06/wk-form4_1796679024.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001201094-26-000012",
+    "doc": "xslF345X06/wk-form4_1796679016.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001411282-26-000029",
+    "doc": "xslF345X06/wk-form4_1796679009.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0002081396-26-000012",
+    "doc": "xslF345X06/wk-form4_1796679003.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001590599-26-000014",
+    "doc": "xslF345X06/wk-form4_1796678998.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001526287-26-000016",
+    "doc": "xslF345X06/wk-form4_1796678992.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001217168-26-000011",
+    "doc": "xslF345X06/wk-form4_1796678986.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0002115144-26-000016",
+    "doc": "xslF345X06/wk-form4_1796678979.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001722163-26-000009",
+    "doc": "xslF345X06/wk-form4_1796678973.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001807380-26-000012",
+    "doc": "xslF345X06/wk-form4_1796678968.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001186518-26-000028",
+    "doc": "xslF345X06/wk-form4_1796678962.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001070847-26-000016",
+    "doc": "xslF345X06/wk-form4_1796678954.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001685837-26-000015",
+    "doc": "xslF345X06/wk-form4_1796678949.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0002010494-26-000016",
+    "doc": "xslF345X06/wk-form4_1796678941.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001614437-26-000012",
+    "doc": "xslF345X06/wk-form4_1796678933.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
     "date": "2026-10-30",
     "acc": "0002115144-26-000014",
     "doc": "xslF345X06/wk-form4_1793391766.xml",
@@ -6748,118 +6860,6 @@
     "acc": "0001590599-26-000012",
     "doc": "xslF345X06/wk-form4_1788897745.xml",
     "desc": "FORM 4"
-   },
-   {
-    "form": "4",
-    "date": "2026-08-17",
-    "acc": "0002055015-26-000015",
-    "doc": "xslF345X06/wk-form4_1786997256.xml",
-    "desc": "FORM 4"
-   },
-   {
-    "form": "4",
-    "date": "2026-08-12",
-    "acc": "0002081396-26-000008",
-    "doc": "xslF345X06/wk-form4_1786573602.xml",
-    "desc": "FORM 4"
-   },
-   {
-    "form": "4",
-    "date": "2026-08-11",
-    "acc": "0001628280-26-055502",
-    "doc": "xslF345X06/wk-form4_1786448315.xml",
-    "desc": "FORM 4"
-   },
-   {
-    "form": "3",
-    "date": "2026-08-11",
-    "acc": "0001628280-26-055499",
-    "doc": "xslF345X06/wk-form3_1786448157.xml",
-    "desc": "FORM 3"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-08-11",
-    "acc": "0000889331-26-000010",
-    "doc": "lfus-20260806.htm",
-    "desc": "8-K"
-   },
-   {
-    "form": "4",
-    "date": "2026-07-31",
-    "acc": "0002115144-26-000010",
-    "doc": "xslF345X06/wk-form4_1785528259.xml",
-    "desc": "FORM 4"
-   },
-   {
-    "form": "10-Q",
-    "date": "2026-07-29",
-    "acc": "0001628280-26-050481",
-    "doc": "lfus-20260627.htm",
-    "desc": "10-Q"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-07-29",
-    "acc": "0001628280-26-050382",
-    "doc": "lfus-20260729.htm",
-    "desc": "8-K"
-   },
-   {
-    "form": "144",
-    "date": "2026-07-17",
-    "acc": "0001628280-26-048639",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-06-22",
-    "acc": "0001807380-26-000008",
-    "doc": "xslF345X06/wk-form4_1782158499.xml",
-    "desc": "FORM 4"
-   },
-   {
-    "form": "144",
-    "date": "2026-06-18",
-    "acc": "0001628280-26-044258",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-06-18",
-    "acc": "0001685837-26-000011",
-    "doc": "xslF345X06/wk-form4_1781812975.xml",
-    "desc": "FORM 4"
-   },
-   {
-    "form": "4",
-    "date": "2026-06-16",
-    "acc": "0001186518-26-000024",
-    "doc": "xslF345X06/wk-form4_1781640135.xml",
-    "desc": "FORM 4"
-   },
-   {
-    "form": "144",
-    "date": "2026-06-15",
-    "acc": "0001628280-26-043240",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-06-11",
-    "acc": "0001070847-26-000010",
-    "doc": "xslF345X06/wk-form4_1781213474.xml",
-    "desc": "FORM 4"
-   },
-   {
-    "form": "144",
-    "date": "2026-06-11",
-    "acc": "0001968582-26-000589",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
@@ -7154,6 +7154,13 @@
   "name": "Meta Platforms, Inc.",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-12-07",
+    "acc": "0001921094-26-001292",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "4",
     "date": "2026-12-02",
     "acc": "0000950103-26-018755",
@@ -7425,13 +7432,6 @@
     "acc": "0001193125-26-445646",
     "doc": "d186765dfwp.htm",
     "desc": "FWP"
-   },
-   {
-    "form": "424B5",
-    "date": "2026-11-03",
-    "acc": "0001193125-26-444440",
-    "doc": "d135326d424b5.htm",
-    "desc": "424B5"
    }
   ]
  },
@@ -7726,6 +7726,13 @@
   "name": "MICROSOFT CORP",
   "filings": [
    {
+    "form": "PX14A6G",
+    "date": "2026-12-07",
+    "acc": "0001214659-26-015156",
+    "doc": "j127263px14a6g.htm",
+    "desc": ""
+   },
+   {
     "form": "4",
     "date": "2026-12-01",
     "acc": "0000789019-26-000240",
@@ -7995,13 +8002,6 @@
     "form": "4",
     "date": "2026-09-11",
     "acc": "0000789019-26-000204",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "4",
-    "date": "2026-09-11",
-    "acc": "0000789019-26-000203",
     "doc": "xslF345X06/form4.xml",
     "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
    }
@@ -9156,6 +9156,13 @@
   "name": "ON SEMICONDUCTOR CORP",
   "filings": [
    {
+    "form": "8-K",
+    "date": "2026-12-07",
+    "acc": "0001140361-26-047209",
+    "doc": "ef20087028_8k.htm",
+    "desc": "8-K"
+   },
+   {
     "form": "4",
     "date": "2026-12-03",
     "acc": "0001225208-26-009388",
@@ -9425,13 +9432,6 @@
     "form": "4",
     "date": "2026-05-18",
     "acc": "0001225208-26-005453",
-    "doc": "xslF345X06/doc4.xml",
-    "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-05-18",
-    "acc": "0001225208-26-005452",
     "doc": "xslF345X06/doc4.xml",
     "desc": ""
    }
@@ -10872,6 +10872,13 @@
   "name": "SITIME Corp",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-07",
+    "acc": "0001792769-26-000015",
+    "doc": "xslF345X06/wk-form4_1796684989.xml",
+    "desc": "FORM 4"
+   },
+   {
     "form": "8-K",
     "date": "2026-12-04",
     "acc": "0001193125-26-488538",
@@ -11143,13 +11150,6 @@
     "acc": "0001950047-26-007830",
     "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
-   },
-   {
-    "form": "10-Q",
-    "date": "2026-08-06",
-    "acc": "0001451809-26-000060",
-    "doc": "sitm-20260630.htm",
-    "desc": "10-Q"
    }
   ]
  },
