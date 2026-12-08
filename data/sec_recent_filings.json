@@ -3439,8 +3439,8 @@
     "form": "424B2",
     "date": "2026-12-07",
     "acc": "0001628280-26-077548",
-    "doc": "coreweave-finalprosupp.htm",
-    "desc": "424B2"
+    "doc": "crwvex127exfilingfees.htm",
+    "desc": ""
    },
    {
     "form": "424B2",
@@ -3453,8 +3453,8 @@
     "form": "S-3ASR",
     "date": "2026-12-07",
     "acc": "0001628280-26-077535",
-    "doc": "coreweave-sx3asr.htm",
-    "desc": "S-3ASR"
+    "doc": "crwvexfilingfees.htm",
+    "desc": ""
    },
    {
     "form": "4",
@@ -5734,8 +5734,8 @@
     "form": "424B7",
     "date": "2026-12-04",
     "acc": "0001628280-26-077452",
-    "doc": "ingrammicro-finalfixedoffe.htm",
-    "desc": "424B7"
+    "doc": "424b7-exfilingfees.htm",
+    "desc": ""
    },
    {
     "form": "424B7",
@@ -5769,8 +5769,8 @@
     "form": "424B7",
     "date": "2026-11-03",
     "acc": "0001628280-26-069589",
-    "doc": "ingram-fixedofferingfinalp.htm",
-    "desc": "424B7"
+    "doc": "ingmfilingfee.htm",
+    "desc": ""
    },
    {
     "form": "424B7",
@@ -5860,8 +5860,8 @@
     "form": "424B7",
     "date": "2026-09-09",
     "acc": "0001628280-26-061145",
-    "doc": "ingrammicro-finalprosupp.htm",
-    "desc": "424B7"
+    "doc": "ingrammicrofilingfees.htm",
+    "desc": ""
    },
    {
     "form": "424B7",
@@ -5993,8 +5993,8 @@
     "form": "424B7",
     "date": "2026-05-06",
     "acc": "0001628280-26-031294",
-    "doc": "ingram-finalprospectusmay2.htm",
-    "desc": "424B7"
+    "doc": "IngramFees.htm",
+    "desc": ""
    },
    {
     "form": "424B7",
@@ -7381,8 +7381,8 @@
     "form": "424B5",
     "date": "2026-11-06",
     "acc": "0001193125-26-450754",
-    "doc": "d44678d424b5.htm",
-    "desc": "424B5"
+    "doc": "d44678dexfilingfees.htm",
+    "desc": "EX-FILING FEES"
    },
    {
     "form": "8-K",
@@ -7395,8 +7395,8 @@
     "form": "424B5",
     "date": "2026-11-05",
     "acc": "0001193125-26-448015",
-    "doc": "d135326d424b5.htm",
-    "desc": "424B5"
+    "doc": "d135326dexfilingfees.htm",
+    "desc": "EX-FILING FEES"
    },
    {
     "form": "4",
@@ -7813,8 +7813,8 @@
     "form": "424B2",
     "date": "2026-11-02",
     "acc": "0001193125-26-442618",
-    "doc": "d150456d424b2.htm",
-    "desc": "424B2"
+    "doc": "d150456dexfilingfees.htm",
+    "desc": "EX-FILING FEES"
    },
    {
     "form": "FWP",
@@ -9264,8 +9264,8 @@
     "form": "S-4",
     "date": "2026-08-21",
     "acc": "0001140361-26-033970",
-    "doc": "ny20076897x1_s4.htm",
-    "desc": "S-4"
+    "doc": "ny20076897x1_ex107.htm",
+    "desc": "FILING FEES TABLE"
    },
    {
     "form": "425",
@@ -10014,6 +10014,13 @@
   "name": "D-Wave Quantum Inc.",
   "filings": [
    {
+    "form": "8-K",
+    "date": "2026-12-08",
+    "acc": "0001907982-26-000194",
+    "doc": "qbts-20261204.htm",
+    "desc": "8-K"
+   },
+   {
     "form": "4",
     "date": "2026-12-04",
     "acc": "0002129321-26-000020",
@@ -10285,13 +10292,6 @@
     "acc": "0001907982-26-000132",
     "doc": "qbts-20260813.htm",
     "desc": "8-K"
-   },
-   {
-    "form": "10-Q",
-    "date": "2026-08-06",
-    "acc": "0001907982-26-000129",
-    "doc": "qbts-20260630.htm",
-    "desc": "10-Q"
    }
   ]
  },
