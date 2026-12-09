@@ -9473,15 +9473,15 @@
     "form": "424B5",
     "date": "2026-11-04",
     "acc": "0001193125-26-445847",
-    "doc": "d181425d424b5.htm",
-    "desc": "424B5"
+    "doc": "d181425dexfilingfees.htm",
+    "desc": "EX-FILING FEES"
    },
    {
     "form": "424B2",
     "date": "2026-11-04",
     "acc": "0001193125-26-445846",
-    "doc": "d181336d424b2.htm",
-    "desc": "424B2"
+    "doc": "d181336dexfilingfees.htm",
+    "desc": "EX-FILING FEES"
    },
    {
     "form": "FWP",
@@ -9508,8 +9508,8 @@
     "form": "S-3ASR",
     "date": "2026-11-02",
     "acc": "0001193125-26-442669",
-    "doc": "d181173ds3asr.htm",
-    "desc": "S-3ASR"
+    "doc": "d181173dexfilingfees.htm",
+    "desc": "EX-FILING FEES"
    },
    {
     "form": "8-K",
@@ -10227,8 +10227,8 @@
     "form": "424B7",
     "date": "2026-09-10",
     "acc": "0001628280-26-061375",
-    "doc": "d-wavex424b7_chips.htm",
-    "desc": "424B7"
+    "doc": "dwavefilingfees091026.htm",
+    "desc": ""
    },
    {
     "form": "4",
@@ -11657,8 +11657,8 @@
     "form": "S-8",
     "date": "2026-08-26",
     "acc": "0000088941-26-000037",
-    "doc": "a2026forms-8registrationst.htm",
-    "desc": "S-8"
+    "doc": "exfilingfees.htm",
+    "desc": ""
    },
    {
     "form": "10-Q",
