@@ -4866,6 +4866,20 @@
   "name": "Hewlett Packard Enterprise Co",
   "filings": [
    {
+    "form": "S-3ASR",
+    "date": "2026-12-14",
+    "acc": "0001628280-26-078738",
+    "doc": "forms-32026.htm",
+    "desc": "S-3ASR"
+   },
+   {
+    "form": "10-K",
+    "date": "2026-12-14",
+    "acc": "0001645590-26-000100",
+    "doc": "hpe-20261031.htm",
+    "desc": "10-K"
+   },
+   {
     "form": "4",
     "date": "2026-12-11",
     "acc": "0001548933-26-000008",
@@ -5128,20 +5142,6 @@
     "form": "4",
     "date": "2026-12-07",
     "acc": "0001788574-26-000004",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "4",
-    "date": "2026-12-07",
-    "acc": "0001584883-26-000008",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "4",
-    "date": "2026-12-07",
-    "acc": "0001648401-26-000013",
     "doc": "xslF345X06/form4.xml",
     "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
    }
@@ -13446,6 +13446,13 @@
   "name": "Quantinuum Inc.",
   "filings": [
    {
+    "form": "EFFECT",
+    "date": "2026-12-11",
+    "acc": "9999999995-26-003816",
+    "doc": "xslEFFECTX01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "424B3",
     "date": "2026-12-11",
     "acc": "0001628280-26-078680",
@@ -13716,13 +13723,6 @@
     "date": "2026-06-04",
     "acc": "0001628280-26-040993",
     "doc": "xslF345X06/wk-form3_1780615118.xml",
-    "desc": "FORM 3"
-   },
-   {
-    "form": "3",
-    "date": "2026-06-04",
-    "acc": "0001628280-26-040992",
-    "doc": "xslF345X06/wk-form3_1780615112.xml",
     "desc": "FORM 3"
    }
   ]
