@@ -290,6 +290,13 @@
   "name": "ANALOG DEVICES INC",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-16",
+    "acc": "0002009110-26-000015",
+    "doc": "xslF345X06/wk-form4_1797456597.xml",
+    "desc": "FORM 4"
+   },
+   {
     "form": "3",
     "date": "2026-12-15",
     "acc": "0000006281-26-000091",
@@ -561,13 +568,6 @@
     "acc": "0002009110-26-000007",
     "doc": "xslF345X06/wk-form4_1788991040.xml",
     "desc": "FORM 4"
-   },
-   {
-    "form": "144",
-    "date": "2026-09-09",
-    "acc": "0001958244-26-000585",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
@@ -2292,6 +2292,34 @@
   "name": "Bloom Energy Corp",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-12-16",
+    "acc": "0001950047-26-012384",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
+    "form": "144",
+    "date": "2026-12-16",
+    "acc": "0001950047-26-012380",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
+    "form": "144",
+    "date": "2026-12-16",
+    "acc": "0001950047-26-012366",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
+    "form": "144",
+    "date": "2026-12-16",
+    "acc": "0001950047-26-012365",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "4",
     "date": "2026-12-02",
     "acc": "0001193125-26-485609",
@@ -2542,34 +2570,6 @@
     "acc": "0001193125-26-352899",
     "doc": "xslF345X06/ownership.xml",
     "desc": "4"
-   },
-   {
-    "form": "144",
-    "date": "2026-08-14",
-    "acc": "0001950047-26-008150",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-08-14",
-    "acc": "0001950047-26-008149",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-08-14",
-    "acc": "0001950047-26-008121",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "SCHEDULE 13G/A",
-    "date": "2026-08-14",
-    "acc": "0001193125-26-350807",
-    "doc": "xslSCHEDULE_13G_X02/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
@@ -2864,6 +2864,13 @@
   "name": "Credo Technology Group Holding Ltd",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-12-16",
+    "acc": "0001950047-26-012338",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "4",
     "date": "2026-12-15",
     "acc": "0001628280-26-079294",
@@ -3135,13 +3142,6 @@
     "acc": "0001628280-26-061180",
     "doc": "xslF345X06/wk-form4_1788990548.xml",
     "desc": "FORM 4"
-   },
-   {
-    "form": "144",
-    "date": "2026-09-04",
-    "acc": "0001950047-26-009126",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
@@ -3481,8 +3481,8 @@
     "form": "424B2",
     "date": "2026-12-07",
     "acc": "0001628280-26-077548",
-    "doc": "crwvex127exfilingfees.htm",
-    "desc": ""
+    "doc": "coreweave-finalprosupp.htm",
+    "desc": "424B2"
    },
    {
     "form": "424B2",
@@ -3495,8 +3495,8 @@
     "form": "S-3ASR",
     "date": "2026-12-07",
     "acc": "0001628280-26-077535",
-    "doc": "crwvexfilingfees.htm",
-    "desc": ""
+    "doc": "coreweave-sx3asr.htm",
+    "desc": "S-3ASR"
    },
    {
     "form": "4",
@@ -7154,6 +7154,13 @@
   "name": "Meta Platforms, Inc.",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-16",
+    "acc": "0000950103-26-019375",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "FORM 4"
+   },
+   {
     "form": "144",
     "date": "2026-12-14",
     "acc": "0001921094-26-001325",
@@ -7425,13 +7432,6 @@
     "acc": "0000950103-26-016962",
     "doc": "xslF345X06/ownership.xml",
     "desc": "FORM 4"
-   },
-   {
-    "form": "FWP",
-    "date": "2026-11-04",
-    "acc": "0001193125-26-447522",
-    "doc": "d154804dfwp.htm",
-    "desc": "FWP"
    }
   ]
  },
@@ -11730,6 +11730,13 @@
   "name": "TD SYNNEX CORP",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-16",
+    "acc": "0001177394-26-000144",
+    "doc": "xslF345X06/wk-form4_1797456547.xml",
+    "desc": "FORM 4"
+   },
+   {
     "form": "144",
     "date": "2026-12-15",
     "acc": "0001950047-26-012305",
@@ -12000,13 +12007,6 @@
     "date": "2026-07-17",
     "acc": "0001177394-26-000082",
     "doc": "xslF345X06/wk-form4_1784319526.xml",
-    "desc": "FORM 4"
-   },
-   {
-    "form": "4",
-    "date": "2026-07-16",
-    "acc": "0001177394-26-000080",
-    "doc": "xslF345X06/wk-form4_1784232603.xml",
     "desc": "FORM 4"
    }
   ]
