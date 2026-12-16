@@ -290,6 +290,20 @@
   "name": "ANALOG DEVICES INC",
   "filings": [
    {
+    "form": "3",
+    "date": "2026-12-15",
+    "acc": "0000006281-26-000091",
+    "doc": "xslF345X06/wk-form3_1797368728.xml",
+    "desc": "FORM 3"
+   },
+   {
+    "form": "144",
+    "date": "2026-12-15",
+    "acc": "0001959173-26-008807",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "4",
     "date": "2026-12-14",
     "acc": "0001201872-26-000022",
@@ -552,20 +566,6 @@
     "form": "144",
     "date": "2026-09-09",
     "acc": "0001958244-26-000585",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "8-K",
-    "date": "2026-09-09",
-    "acc": "0001193125-26-385938",
-    "doc": "d924057d8k.htm",
-    "desc": "8-K"
-   },
-   {
-    "form": "144",
-    "date": "2026-09-08",
-    "acc": "0001959173-26-006775",
     "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
    }
@@ -2865,6 +2865,13 @@
   "filings": [
    {
     "form": "4",
+    "date": "2026-12-15",
+    "acc": "0001628280-26-079294",
+    "doc": "xslF345X06/wk-form4_1797368923.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
     "date": "2026-12-09",
     "acc": "0001628280-26-078122",
     "doc": "xslF345X06/wk-form4_1796850036.xml",
@@ -3135,13 +3142,6 @@
     "acc": "0001950047-26-009126",
     "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
-   },
-   {
-    "form": "S-8",
-    "date": "2026-09-02",
-    "acc": "0001628280-26-060117",
-    "doc": "exfilingfees.htm",
-    "desc": "EX-FILING FEES"
    }
   ]
  },
@@ -3436,6 +3436,27 @@
   "name": "CoreWeave, Inc.",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-15",
+    "acc": "0001769628-26-000502",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "PRIMARY DOCUMENT"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-15",
+    "acc": "0001769628-26-000500",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "PRIMARY DOCUMENT"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-15",
+    "acc": "0001769628-26-000498",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "PRIMARY DOCUMENT"
+   },
+   {
     "form": "8-K",
     "date": "2026-12-14",
     "acc": "0001769628-26-000496",
@@ -3693,27 +3714,6 @@
     "acc": "0001950047-26-010205",
     "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-10-13",
-    "acc": "0001950047-26-010179",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-10-13",
-    "acc": "0001950047-26-010166",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-10-08",
-    "acc": "0001769628-26-000447",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
    }
   ]
  },
@@ -6011,6 +6011,20 @@
   "filings": [
    {
     "form": "4",
+    "date": "2026-12-15",
+    "acc": "0001193125-26-498120",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-15",
+    "acc": "0001193125-26-498118",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
     "date": "2026-12-11",
     "acc": "0001193125-26-495029",
     "doc": "xslF345X06/ownership.xml",
@@ -6274,20 +6288,6 @@
     "acc": "0001193125-26-327127",
     "doc": "ionq-20260731.htm",
     "desc": "8-K"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-07-28",
-    "acc": "0001193125-26-321221",
-    "doc": "ionq-20260728.htm",
-    "desc": "8-K"
-   },
-   {
-    "form": "SCHEDULE 13G/A",
-    "date": "2026-07-28",
-    "acc": "0002012383-26-002532",
-    "doc": "xslSCHEDULE_13G_X02/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
@@ -7727,6 +7727,27 @@
   "filings": [
    {
     "form": "4",
+    "date": "2026-12-15",
+    "acc": "0000789019-26-000292",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-15",
+    "acc": "0000789019-26-000291",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "3",
+    "date": "2026-12-15",
+    "acc": "0000789019-26-000290",
+    "doc": "xslF345X06/form3.xml",
+    "desc": "INITIAL STATEMENT OF BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
     "date": "2026-12-11",
     "acc": "0000789019-26-000286",
     "doc": "xslF345X06/form4.xml",
@@ -7983,27 +8004,6 @@
     "acc": "0001193125-26-442618",
     "doc": "d150456dexfilingfees.htm",
     "desc": "EX-FILING FEES"
-   },
-   {
-    "form": "FWP",
-    "date": "2026-10-30",
-    "acc": "0001193125-26-439794",
-    "doc": "d799291dfwp.htm",
-    "desc": "FWP"
-   },
-   {
-    "form": "424B2",
-    "date": "2026-10-29",
-    "acc": "0001193125-26-437008",
-    "doc": "d150456d424b2.htm",
-    "desc": "424B2"
-   },
-   {
-    "form": "PX14A6G",
-    "date": "2026-10-28",
-    "acc": "0000921895-26-002869",
-    "doc": "px14a6g14098012_10282026.htm",
-    "desc": ""
    }
   ]
  },
@@ -8915,15 +8915,15 @@
     "form": "S-8",
     "date": "2026-10-06",
     "acc": "0001104659-26-114090",
-    "doc": "tm2626897d2_s8.htm",
-    "desc": "FORM S-8"
+    "doc": "tm2626897d2_ex-filingfees.htm",
+    "desc": "EX-FILING FEES"
    },
    {
     "form": "S-8",
     "date": "2026-10-06",
     "acc": "0001104659-26-114085",
-    "doc": "tm2626897d1_s8.htm",
-    "desc": "FORM S-8"
+    "doc": "tm2626897d1_ex-filingfees.htm",
+    "desc": "EX-FILING FEES"
    },
    {
     "form": "8-K",
@@ -8957,8 +8957,8 @@
     "form": "S-4",
     "date": "2026-09-08",
     "acc": "0001104659-26-105967",
-    "doc": "tm2624896-1_s4.htm",
-    "desc": "S-4"
+    "doc": "tm2624896d1_ex-filingfees.htm",
+    "desc": "EX-FILING FEES"
    },
    {
     "form": "4",
@@ -9090,8 +9090,8 @@
     "form": "S-3ASR",
     "date": "2026-06-08",
     "acc": "0001104659-26-071191",
-    "doc": "tm2617056d1_s3asr.htm",
-    "desc": "S-3ASR"
+    "doc": "tm2617056d1_ex-filingfees.htm",
+    "desc": "EX-FILING FEES"
    },
    {
     "form": "8-K",
@@ -9442,6 +9442,13 @@
   "name": "ORACLE CORP",
   "filings": [
    {
+    "form": "10-Q",
+    "date": "2026-12-15",
+    "acc": "0001193125-26-497485",
+    "doc": "orcl-20261130.htm",
+    "desc": "10-Q"
+   },
+   {
     "form": "8-K",
     "date": "2026-12-14",
     "acc": "0001193125-26-495937",
@@ -9711,13 +9718,6 @@
     "form": "4",
     "date": "2026-09-17",
     "acc": "0001341439-26-000082",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-09-17",
-    "acc": "0001341439-26-000081",
     "doc": "xslF345X06/form4.xml",
     "desc": "PRIMARY DOCUMENT"
    }
@@ -11730,6 +11730,13 @@
   "name": "TD SYNNEX CORP",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-12-15",
+    "acc": "0001950047-26-012305",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "4",
     "date": "2026-11-17",
     "acc": "0001177394-26-000141",
@@ -12001,13 +12008,6 @@
     "acc": "0001177394-26-000080",
     "doc": "xslF345X06/wk-form4_1784232603.xml",
     "desc": "FORM 4"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-07-16",
-    "acc": "0001628280-26-048449",
-    "doc": "snx-20260710.htm",
-    "desc": "8-K"
    }
   ]
  },
@@ -12589,6 +12589,13 @@
   "filings": [
    {
     "form": "4",
+    "date": "2026-12-15",
+    "acc": "0000950142-26-003292",
+    "doc": "xslF345X06/es260867815_4-fradin.xml",
+    "desc": "OWNERSHIP DOCUMENT"
+   },
+   {
+    "form": "4",
     "date": "2026-12-03",
     "acc": "0001628280-26-077115",
     "doc": "xslF345X06/wk-form4_1796332664.xml",
@@ -12858,13 +12865,6 @@
     "date": "2026-06-26",
     "acc": "0001628280-26-045747",
     "doc": "xslF345X06/wk-form4_1782504579.xml",
-    "desc": "FORM 4"
-   },
-   {
-    "form": "4",
-    "date": "2026-06-26",
-    "acc": "0001628280-26-045746",
-    "doc": "xslF345X06/wk-form4_1782504573.xml",
     "desc": "FORM 4"
    }
   ]
