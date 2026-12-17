@@ -4911,8 +4911,8 @@
     "form": "S-3ASR",
     "date": "2026-12-14",
     "acc": "0001628280-26-078738",
-    "doc": "exfilingfeess3asr.htm",
-    "desc": "EX-FILING FEES"
+    "doc": "forms-32026.htm",
+    "desc": "S-3ASR"
    },
    {
     "form": "10-K",
@@ -5724,6 +5724,13 @@
   "name": "Ingram Micro Holding Corp",
   "filings": [
    {
+    "form": "8-K",
+    "date": "2026-12-17",
+    "acc": "0001193125-26-501423",
+    "doc": "d153180d8k.htm",
+    "desc": "8-K"
+   },
+   {
     "form": "4",
     "date": "2026-12-09",
     "acc": "0001104659-26-135963",
@@ -5995,13 +6002,6 @@
     "acc": "0001628280-26-032163",
     "doc": "ingm-20260505.htm",
     "desc": "8-K"
-   },
-   {
-    "form": "424B7",
-    "date": "2026-05-06",
-    "acc": "0001628280-26-031294",
-    "doc": "IngramFees.htm",
-    "desc": ""
    }
   ]
  },
@@ -8584,6 +8584,13 @@
   "name": "INSIGHT ENTERPRISES INC",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001962296-26-000002",
+    "doc": "xslF345X06/wk-form4_1797543416.xml",
+    "desc": "FORM 4"
+   },
+   {
     "form": "8-K",
     "date": "2026-12-02",
     "acc": "0000932696-26-000093",
@@ -8853,13 +8860,6 @@
     "form": "4",
     "date": "2026-05-15",
     "acc": "0001193125-26-226915",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-05-15",
-    "acc": "0001193125-26-226897",
     "doc": "xslF345X06/ownership.xml",
     "desc": "4"
    }
@@ -9729,6 +9729,13 @@
   "filings": [
    {
     "form": "8-K",
+    "date": "2026-12-17",
+    "acc": "0001213900-26-130504",
+    "doc": "ea0315448-8k_power.htm",
+    "desc": "CURRENT REPORT"
+   },
+   {
+    "form": "8-K",
     "date": "2026-12-04",
     "acc": "0000833640-26-000158",
     "doc": "powi-20261201.htm",
@@ -9999,13 +10006,6 @@
     "acc": "0000833640-26-000085",
     "doc": "powi-20260514xsd.htm",
     "desc": "SD"
-   },
-   {
-    "form": "144",
-    "date": "2026-05-13",
-    "acc": "0001969223-26-000550",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
@@ -10586,6 +10586,55 @@
   "name": "SANMINA CORP",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001104659-26-138450",
+    "doc": "xslF345X06/tm2632144-5_4seq1.xml",
+    "desc": "OWNERSHIP DOCUMENT"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001104659-26-138448",
+    "doc": "xslF345X06/tm2632144-4_4seq1.xml",
+    "desc": "OWNERSHIP DOCUMENT"
+   },
+   {
+    "form": "144",
+    "date": "2026-12-17",
+    "acc": "0001950047-26-012408",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001104659-26-138443",
+    "doc": "xslF345X06/tm2632144-3_4seq1.xml",
+    "desc": "OWNERSHIP DOCUMENT"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001104659-26-138442",
+    "doc": "xslF345X06/tm2632144-2_4seq1.xml",
+    "desc": "OWNERSHIP DOCUMENT"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001104659-26-138441",
+    "doc": "xslF345X06/tm2632144-1_4seq1.xml",
+    "desc": "OWNERSHIP DOCUMENT"
+   },
+   {
+    "form": "144",
+    "date": "2026-12-17",
+    "acc": "0001950047-26-012399",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "8-K",
     "date": "2026-12-11",
     "acc": "0001104659-26-136550",
@@ -10815,55 +10864,6 @@
     "acc": "0001104659-26-054104",
     "doc": "xslF345X06/tm2613246-1_4seq1.xml",
     "desc": "OWNERSHIP DOCUMENT"
-   },
-   {
-    "form": "144",
-    "date": "2026-04-30",
-    "acc": "0001950047-26-003854",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "SCHEDULE 13G",
-    "date": "2026-04-30",
-    "acc": "0002100119-26-001026",
-    "doc": "xslSCHEDULE_13G_X02/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-04-29",
-    "acc": "0001950047-26-003824",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "SCHEDULE 13G",
-    "date": "2026-04-29",
-    "acc": "0002100121-26-000714",
-    "doc": "xslSCHEDULE_13G_X02/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "S-8",
-    "date": "2026-04-27",
-    "acc": "0000897723-26-000027",
-    "doc": "exfilingfees.htm",
-    "desc": "EX-FILING FEES"
-   },
-   {
-    "form": "10-Q",
-    "date": "2026-04-27",
-    "acc": "0000897723-26-000025",
-    "doc": "sanm-20260328.htm",
-    "desc": "10-Q"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-04-27",
-    "acc": "0000897723-26-000024",
-    "doc": "sanm-20260427.htm",
-    "desc": "8-K"
    }
   ]
  },
