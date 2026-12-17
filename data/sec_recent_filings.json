@@ -4581,6 +4581,83 @@
   "filings": [
    {
     "form": "4",
+    "date": "2026-12-16",
+    "acc": "0001193125-26-500203",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-16",
+    "acc": "0001193125-26-500189",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-16",
+    "acc": "0001193125-26-500186",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-16",
+    "acc": "0001193125-26-500169",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-16",
+    "acc": "0001193125-26-500129",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-16",
+    "acc": "0001193125-26-500080",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-16",
+    "acc": "0001193125-26-499990",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-16",
+    "acc": "0001193125-26-499949",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-16",
+    "acc": "0001193125-26-499948",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-16",
+    "acc": "0001193125-26-499947",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-16",
+    "acc": "0001193125-26-499945",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
     "date": "2026-12-02",
     "acc": "0001193125-26-485643",
     "doc": "xslF345X06/ownership.xml",
@@ -4779,83 +4856,6 @@
     "form": "144",
     "date": "2026-10-29",
     "acc": "0001921094-26-001121",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "10-Q",
-    "date": "2026-10-29",
-    "acc": "0001652044-26-000084",
-    "doc": "goog-20260930.htm",
-    "desc": "10-Q"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-10-28",
-    "acc": "0001652044-26-000080",
-    "doc": "goog-20261028.htm",
-    "desc": "8-K"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-27",
-    "acc": "0001193125-26-434846",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-27",
-    "acc": "0001193125-26-434841",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-27",
-    "acc": "0001193125-26-434840",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-27",
-    "acc": "0001193125-26-434839",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-27",
-    "acc": "0001193125-26-434837",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-27",
-    "acc": "0001193125-26-434831",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-15",
-    "acc": "0001193125-26-423187",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-02",
-    "acc": "0001193125-26-412669",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "144",
-    "date": "2026-09-30",
-    "acc": "0001921094-26-001058",
     "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
    }
