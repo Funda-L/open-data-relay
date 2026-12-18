@@ -4581,6 +4581,20 @@
   "filings": [
    {
     "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001193125-26-501737",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001193125-26-501733",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
     "date": "2026-12-16",
     "acc": "0001193125-26-500203",
     "doc": "xslF345X06/ownership.xml",
@@ -4844,20 +4858,6 @@
     "acc": "0001193125-26-442515",
     "doc": "d125079d424b5.htm",
     "desc": "424B5"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-30",
-    "acc": "0001193125-26-442116",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "144",
-    "date": "2026-10-29",
-    "acc": "0001921094-26-001121",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
@@ -4865,6 +4865,62 @@
   "cik": "0001645590",
   "name": "Hewlett Packard Enterprise Co",
   "filings": [
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001023219-26-000017",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001233171-26-000016",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001655996-26-000016",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001548933-26-000010",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001560849-26-000020",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001648401-26-000021",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001812556-26-000016",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "144",
+    "date": "2026-12-17",
+    "acc": "0001958244-26-000813",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
    {
     "form": "4",
     "date": "2026-12-14",
@@ -5086,62 +5142,6 @@
     "form": "4",
     "date": "2026-12-09",
     "acc": "0002060058-26-000004",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "4",
-    "date": "2026-12-09",
-    "acc": "0001655286-26-000004",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "144",
-    "date": "2026-12-09",
-    "acc": "0001628280-26-078183",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-12-09",
-    "acc": "0001628280-26-078181",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-12-09",
-    "acc": "0001628280-26-078179",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-12-09",
-    "acc": "0001628280-26-078177",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-12-09",
-    "acc": "0001628280-26-078168",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-12-08",
-    "acc": "0001628280-26-077934",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-12-07",
-    "acc": "0001548933-26-000002",
     "doc": "xslF345X06/form4.xml",
     "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
    }
@@ -6296,6 +6296,34 @@
   "name": "JABIL INC",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-12-17",
+    "acc": "0001969223-26-001294",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
+    "form": "144",
+    "date": "2026-12-17",
+    "acc": "0001969223-26-001293",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
+    "form": "144",
+    "date": "2026-12-17",
+    "acc": "0001969223-26-001292",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
+    "form": "144",
+    "date": "2026-12-17",
+    "acc": "0001969223-26-001291",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "8-K",
     "date": "2026-12-16",
     "acc": "0001628280-26-079456",
@@ -6545,34 +6573,6 @@
     "date": "2026-10-20",
     "acc": "0001225208-26-008466",
     "doc": "xslF345X06/doc4.xml",
-    "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-10-20",
-    "acc": "0001225208-26-008465",
-    "doc": "xslF345X06/doc4.xml",
-    "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-10-20",
-    "acc": "0001225208-26-008464",
-    "doc": "xslF345X06/doc4.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-10-20",
-    "acc": "0001969223-26-001082",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-10-19",
-    "acc": "0001969223-26-001081",
-    "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
    }
   ]
@@ -8586,6 +8586,41 @@
    {
     "form": "4",
     "date": "2026-12-17",
+    "acc": "0001356493-26-000002",
+    "doc": "xslF345X06/wk-form4_1797546886.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001913274-26-000002",
+    "doc": "xslF345X06/wk-form4_1797546788.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001905079-26-000002",
+    "doc": "xslF345X06/wk-form4_1797546693.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0002004666-26-000002",
+    "doc": "xslF345X06/wk-form4_1797546522.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0002129230-26-000002",
+    "doc": "xslF345X06/wk-form4_1797546317.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
     "acc": "0001962296-26-000002",
     "doc": "xslF345X06/wk-form4_1797543416.xml",
     "desc": "FORM 4"
@@ -8825,41 +8860,6 @@
     "form": "4",
     "date": "2026-05-19",
     "acc": "0001193125-26-230743",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-05-19",
-    "acc": "0001193125-26-230716",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-05-15",
-    "acc": "0001193125-26-227026",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-05-15",
-    "acc": "0001193125-26-227009",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-05-15",
-    "acc": "0001193125-26-226983",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-05-15",
-    "acc": "0001193125-26-226915",
     "doc": "xslF345X06/ownership.xml",
     "desc": "4"
    }
@@ -10014,6 +10014,34 @@
   "name": "D-Wave Quantum Inc.",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001907982-26-000205",
+    "doc": "xslF345X06/wk-form4_1797548103.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001907982-26-000203",
+    "doc": "xslF345X06/wk-form4_1797548030.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001907982-26-000201",
+    "doc": "xslF345X06/wk-form4_1797547996.xml",
+    "desc": "FORM 4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001907982-26-000199",
+    "doc": "xslF345X06/wk-form4_1797547964.xml",
+    "desc": "FORM 4"
+   },
+   {
     "form": "8-K",
     "date": "2026-12-16",
     "acc": "0001907982-26-000196",
@@ -10264,34 +10292,6 @@
     "acc": "0001907982-26-000141",
     "doc": "qbts-20260904.htm",
     "desc": "8-K"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-08-25",
-    "acc": "0001907982-26-000138",
-    "doc": "qbts-20260819.htm",
-    "desc": "8-K"
-   },
-   {
-    "form": "4",
-    "date": "2026-08-18",
-    "acc": "0001974777-26-000016",
-    "doc": "xslF345X06/wk-form4_1787091038.xml",
-    "desc": "FORM 4"
-   },
-   {
-    "form": "4",
-    "date": "2026-08-18",
-    "acc": "0002129321-26-000013",
-    "doc": "xslF345X06/wk-form4_1787090999.xml",
-    "desc": "FORM 4"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-08-18",
-    "acc": "0001907982-26-000135",
-    "doc": "qbts-20260818.htm",
-    "desc": "8-K"
    }
   ]
  },
@@ -10299,6 +10299,13 @@
   "cik": "0001838359",
   "name": "Rigetti Computing, Inc.",
   "filings": [
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001123292-26-001705",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
    {
     "form": "8-K",
     "date": "2026-12-07",
@@ -10569,13 +10576,6 @@
     "form": "144",
     "date": "2026-06-02",
     "acc": "0001967940-26-000027",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-06-01",
-    "acc": "0001967940-26-000026",
     "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
    }
