@@ -2292,6 +2292,34 @@
   "name": "Bloom Energy Corp",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001193125-26-501851",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001193125-26-501849",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001193125-26-501845",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-17",
+    "acc": "0001193125-26-501844",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "4"
+   },
+   {
     "form": "144",
     "date": "2026-12-16",
     "acc": "0001950047-26-012384",
@@ -2540,34 +2568,6 @@
     "form": "4",
     "date": "2026-08-18",
     "acc": "0001193125-26-355897",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-08-18",
-    "acc": "0001193125-26-355894",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "4",
-    "date": "2026-08-18",
-    "acc": "0001193125-26-355893",
-    "doc": "xslF345X06/ownership.xml",
-    "desc": "4"
-   },
-   {
-    "form": "144",
-    "date": "2026-08-17",
-    "acc": "0001949846-26-000517",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-08-14",
-    "acc": "0001193125-26-352899",
     "doc": "xslF345X06/ownership.xml",
     "desc": "4"
    }
@@ -5748,8 +5748,8 @@
     "form": "424B7",
     "date": "2026-12-04",
     "acc": "0001628280-26-077452",
-    "doc": "424b7-exfilingfees.htm",
-    "desc": ""
+    "doc": "ingrammicro-finalfixedoffe.htm",
+    "desc": "424B7"
    },
    {
     "form": "424B7",
@@ -5783,8 +5783,8 @@
     "form": "424B7",
     "date": "2026-11-03",
     "acc": "0001628280-26-069589",
-    "doc": "ingmfilingfee.htm",
-    "desc": ""
+    "doc": "ingram-fixedofferingfinalp.htm",
+    "desc": "424B7"
    },
    {
     "form": "424B7",
@@ -5874,8 +5874,8 @@
     "form": "424B7",
     "date": "2026-09-09",
     "acc": "0001628280-26-061145",
-    "doc": "ingrammicrofilingfees.htm",
-    "desc": ""
+    "doc": "ingrammicro-finalprosupp.htm",
+    "desc": "424B7"
    },
    {
     "form": "424B7",
