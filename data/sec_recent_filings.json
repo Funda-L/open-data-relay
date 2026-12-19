@@ -3437,6 +3437,34 @@
   "filings": [
    {
     "form": "4",
+    "date": "2026-12-18",
+    "acc": "0001104659-26-139258",
+    "doc": "xslF345X06/tm2632242-4_4seq1.xml",
+    "desc": "OWNERSHIP DOCUMENT"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-18",
+    "acc": "0001104659-26-139257",
+    "doc": "xslF345X06/tm2632242-3_4seq1.xml",
+    "desc": "OWNERSHIP DOCUMENT"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-18",
+    "acc": "0001104659-26-139255",
+    "doc": "xslF345X06/tm2632242-2_4seq1.xml",
+    "desc": "OWNERSHIP DOCUMENT"
+   },
+   {
+    "form": "4",
+    "date": "2026-12-18",
+    "acc": "0001104659-26-139254",
+    "doc": "xslF345X06/tm2632242-1_4seq1.xml",
+    "desc": "OWNERSHIP DOCUMENT"
+   },
+   {
+    "form": "4",
     "date": "2026-12-15",
     "acc": "0001769628-26-000502",
     "doc": "xslF345X06/form4.xml",
@@ -3686,34 +3714,6 @@
     "acc": "0001769628-26-000451",
     "doc": "xslF345X06/form4.xml",
     "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-22",
-    "acc": "0001769628-26-000450",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-14",
-    "acc": "0001769628-26-000449",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-10-14",
-    "acc": "0001769628-26-000448",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "144",
-    "date": "2026-10-13",
-    "acc": "0001950047-26-010205",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
