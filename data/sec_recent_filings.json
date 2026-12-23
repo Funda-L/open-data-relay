@@ -6083,15 +6083,15 @@
     "form": "424B7",
     "date": "2026-11-13",
     "acc": "0001193125-26-461012",
-    "doc": "ionq_exfilingfees.htm",
-    "desc": "EX-FILING FEES"
+    "doc": "ionq-20261113.htm",
+    "desc": "424B7"
    },
    {
     "form": "S-8",
     "date": "2026-11-05",
     "acc": "0001193125-26-449860",
-    "doc": "ionq_exfilingfees.htm",
-    "desc": "EX-FILING FEES"
+    "doc": "ionq-20261105.htm",
+    "desc": "S-8"
    },
    {
     "form": "10-Q",
@@ -6132,8 +6132,8 @@
     "form": "424B5",
     "date": "2026-10-14",
     "acc": "0001193125-26-421074",
-    "doc": "d165327dexfilingfees.htm",
-    "desc": "EX-FILING FEES"
+    "doc": "d165327d424b5.htm",
+    "desc": "424B5"
    },
    {
     "form": "424B5",
@@ -6279,8 +6279,8 @@
     "form": "424B7",
     "date": "2026-08-07",
     "acc": "0001193125-26-339020",
-    "doc": "ionq_exfilingfees.htm",
-    "desc": "EX-FILING FEES"
+    "doc": "ionq-20260806.htm",
+    "desc": "424B7"
    },
    {
     "form": "8-K",
