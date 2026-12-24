@@ -3436,6 +3436,13 @@
   "name": "CoreWeave, Inc.",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-23",
+    "acc": "0001769628-26-000504",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "PRIMARY DOCUMENT"
+   },
+   {
     "form": "144",
     "date": "2026-12-22",
     "acc": "0001950047-26-012601",
@@ -3707,13 +3714,6 @@
     "acc": "0001950047-26-010733",
     "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-10-30",
-    "acc": "0001769628-26-000452",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
    }
   ]
  },
@@ -7154,6 +7154,13 @@
   "name": "Meta Platforms, Inc.",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-23",
+    "acc": "0000950103-26-019780",
+    "doc": "xslF345X06/ownership.xml",
+    "desc": "FORM 4"
+   },
+   {
     "form": "144",
     "date": "2026-12-21",
     "acc": "0001921094-26-001352",
@@ -7425,13 +7432,6 @@
     "acc": "0001193125-26-450074",
     "doc": "d166273d8k.htm",
     "desc": "8-K"
-   },
-   {
-    "form": "424B5",
-    "date": "2026-11-05",
-    "acc": "0001193125-26-448015",
-    "doc": "d135326d424b5.htm",
-    "desc": "424B5"
    }
   ]
  },
