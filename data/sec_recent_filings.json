@@ -290,6 +290,13 @@
   "name": "ANALOG DEVICES INC",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-12-29",
+    "acc": "0001959173-26-009002",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "4",
     "date": "2026-12-23",
     "acc": "0002169531-26-000002",
@@ -561,13 +568,6 @@
     "acc": "0001193125-26-391414",
     "doc": "d72941d424b2.htm",
     "desc": "424B2"
-   },
-   {
-    "form": "4",
-    "date": "2026-09-10",
-    "acc": "0000900729-26-000017",
-    "doc": "xslF345X06/wk-form4_1789075246.xml",
-    "desc": "FORM 4"
    }
   ]
  },
@@ -4295,6 +4295,13 @@
   "filings": [
    {
     "form": "8-K",
+    "date": "2026-12-29",
+    "acc": "0001104659-26-141180",
+    "doc": "tm2632564d1_8k.htm",
+    "desc": "FORM 8-K"
+   },
+   {
+    "form": "8-K",
     "date": "2026-12-18",
     "acc": "0001193125-26-502212",
     "doc": "d177782d8k.htm",
@@ -4565,13 +4572,6 @@
     "acc": "0001193125-26-391931",
     "doc": "d114361ddefa14a.htm",
     "desc": "DEFA14A"
-   },
-   {
-    "form": "DEFA14A",
-    "date": "2026-09-15",
-    "acc": "0001193125-26-391924",
-    "doc": "d364424ddefa14a.htm",
-    "desc": "DEFA14A"
    }
   ]
  },
@@ -4579,6 +4579,13 @@
   "cik": "0001652044",
   "name": "Alphabet Inc.",
   "filings": [
+   {
+    "form": "8-K",
+    "date": "2026-12-29",
+    "acc": "0001652044-26-000091",
+    "doc": "goog-20261224.htm",
+    "desc": "8-K"
+   },
    {
     "form": "4",
     "date": "2026-12-17",
@@ -4851,13 +4858,6 @@
     "acc": "0001193125-26-443857",
     "doc": "d134038dfwp.htm",
     "desc": "FWP"
-   },
-   {
-    "form": "424B5",
-    "date": "2026-11-02",
-    "acc": "0001193125-26-442515",
-    "doc": "d125079d424b5.htm",
-    "desc": "424B5"
    }
   ]
  },
@@ -8298,6 +8298,34 @@
   "name": "Nebius Group N.V.",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-12-29",
+    "acc": "0001973379-26-000414",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
+    "form": "144",
+    "date": "2026-12-29",
+    "acc": "0001973379-26-000413",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
+    "form": "144",
+    "date": "2026-12-29",
+    "acc": "0001973379-26-000412",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
+    "form": "144",
+    "date": "2026-12-29",
+    "acc": "0001973379-26-000411",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "4",
     "date": "2026-12-03",
     "acc": "0001513845-26-000160",
@@ -8546,34 +8574,6 @@
     "form": "4",
     "date": "2026-09-16",
     "acc": "0001513845-26-000112",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "144",
-    "date": "2026-09-15",
-    "acc": "0001950047-26-009522",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "6-K",
-    "date": "2026-09-08",
-    "acc": "0001104659-26-105749",
-    "doc": "tm2624958d1_6k.htm",
-    "desc": "FORM 6-K"
-   },
-   {
-    "form": "4",
-    "date": "2026-09-03",
-    "acc": "0001513845-26-000110",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "PRIMARY DOCUMENT"
-   },
-   {
-    "form": "4",
-    "date": "2026-09-03",
-    "acc": "0001513845-26-000108",
     "doc": "xslF345X06/form4.xml",
     "desc": "PRIMARY DOCUMENT"
    }
@@ -10300,6 +10300,13 @@
   "name": "Rigetti Computing, Inc.",
   "filings": [
    {
+    "form": "8-K",
+    "date": "2026-12-29",
+    "acc": "0001104659-26-141165",
+    "doc": "tm2632842d1_8k.htm",
+    "desc": "FORM 8-K"
+   },
+   {
     "form": "4",
     "date": "2026-12-17",
     "acc": "0001123292-26-001705",
@@ -10571,13 +10578,6 @@
     "acc": "0001123292-26-000801",
     "doc": "xslF345X06/form4.xml",
     "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "144",
-    "date": "2026-06-02",
-    "acc": "0001967940-26-000027",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
