@@ -2864,6 +2864,13 @@
   "name": "Credo Technology Group Holding Ltd",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-28",
+    "acc": "0001628280-26-081315",
+    "doc": "xslF345X06/wk-form4_1798493704.xml",
+    "desc": "FORM 4"
+   },
+   {
     "form": "3",
     "date": "2026-12-23",
     "acc": "0001628280-26-081149",
@@ -3135,13 +3142,6 @@
     "acc": "0001950047-26-009694",
     "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
-   },
-   {
-    "form": "4",
-    "date": "2026-09-16",
-    "acc": "0001628280-26-062295",
-    "doc": "xslF345X06/wk-form4_1789591996.xml",
-    "desc": "FORM 4"
    }
   ]
  },
@@ -4867,6 +4867,13 @@
   "filings": [
    {
     "form": "4",
+    "date": "2026-12-28",
+    "acc": "0001584883-26-000018",
+    "doc": "xslF345X06/form4.xml",
+    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
+   },
+   {
+    "form": "4",
     "date": "2026-12-18",
     "acc": "0001560849-26-000022",
     "doc": "xslF345X06/form4.xml",
@@ -5135,13 +5142,6 @@
     "form": "4",
     "date": "2026-12-09",
     "acc": "0001812556-26-000008",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "4",
-    "date": "2026-12-09",
-    "acc": "0001584883-26-000010",
     "doc": "xslF345X06/form4.xml",
     "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
    }
@@ -7154,6 +7154,13 @@
   "name": "Meta Platforms, Inc.",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-12-28",
+    "acc": "0001921094-26-001371",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "4",
     "date": "2026-12-23",
     "acc": "0000950103-26-019780",
@@ -7425,13 +7432,6 @@
     "acc": "0001193125-26-450754",
     "doc": "d44678d424b5.htm",
     "desc": "424B5"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-11-05",
-    "acc": "0001193125-26-450074",
-    "doc": "d166273d8k.htm",
-    "desc": "8-K"
    }
   ]
  },
@@ -10872,6 +10872,13 @@
   "name": "SITIME Corp",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-12-28",
+    "acc": "0001950047-26-012681",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "SCHEDULE 13G/A",
     "date": "2026-12-23",
     "acc": "0001071571-26-000007",
@@ -11142,13 +11149,6 @@
     "date": "2026-08-24",
     "acc": "0001999852-26-000003",
     "doc": "xslF345X06/wk-form4_1787618736.xml",
-    "desc": "FORM 4"
-   },
-   {
-    "form": "4",
-    "date": "2026-08-24",
-    "acc": "0002014208-26-000010",
-    "doc": "xslF345X06/wk-form4_1787618705.xml",
     "desc": "FORM 4"
    }
   ]
@@ -12588,6 +12588,13 @@
   "name": "Vertiv Holdings Co",
   "filings": [
    {
+    "form": "4",
+    "date": "2026-12-28",
+    "acc": "0000950142-26-003362",
+    "doc": "xslF345X06/es260870825_4-sanghi.xml",
+    "desc": "OWNERSHIP DOCUMENT"
+   },
+   {
     "form": "144",
     "date": "2026-12-23",
     "acc": "0001950047-26-012632",
@@ -12859,13 +12866,6 @@
     "acc": "0001628280-26-059961",
     "doc": "vrt-20260902.htm",
     "desc": "8-K"
-   },
-   {
-    "form": "144",
-    "date": "2026-09-01",
-    "acc": "0001950047-26-008942",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
    }
   ]
  },
@@ -13161,6 +13161,13 @@
   "filings": [
    {
     "form": "8-K",
+    "date": "2026-12-28",
+    "acc": "0001628280-26-081325",
+    "doc": "infq-20261219.htm",
+    "desc": "8-K"
+   },
+   {
+    "form": "8-K",
     "date": "2026-12-22",
     "acc": "0001628280-26-080778",
     "doc": "infq-20261222.htm",
@@ -13431,13 +13438,6 @@
     "acc": "0001193125-26-227206",
     "doc": "d131935d10q.htm",
     "desc": "10-Q"
-   },
-   {
-    "form": "8-K",
-    "date": "2026-05-14",
-    "acc": "0001193125-26-224350",
-    "doc": "d89415d8k.htm",
-    "desc": "8-K"
    }
   ]
  },
