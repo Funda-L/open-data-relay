@@ -4866,6 +4866,13 @@
   "name": "Hewlett Packard Enterprise Co",
   "filings": [
    {
+    "form": "144",
+    "date": "2026-12-30",
+    "acc": "0001628280-26-081503",
+    "doc": "xsl144X01/primary_doc.xml",
+    "desc": ""
+   },
+   {
     "form": "4",
     "date": "2026-12-28",
     "acc": "0001584883-26-000018",
@@ -5135,13 +5142,6 @@
     "form": "4",
     "date": "2026-12-09",
     "acc": "0001648401-26-000015",
-    "doc": "xslF345X06/form4.xml",
-    "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
-   },
-   {
-    "form": "4",
-    "date": "2026-12-09",
-    "acc": "0001812556-26-000008",
     "doc": "xslF345X06/form4.xml",
     "desc": "STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES"
    }
@@ -10586,6 +10586,13 @@
   "name": "SANMINA CORP",
   "filings": [
    {
+    "form": "8-K",
+    "date": "2026-12-30",
+    "acc": "0001104659-26-141673",
+    "doc": "tm2632903d1_8k.htm",
+    "desc": "FORM 8-K"
+   },
+   {
     "form": "4",
     "date": "2026-12-18",
     "acc": "0001104659-26-139109",
@@ -10855,13 +10862,6 @@
     "form": "144",
     "date": "2026-05-01",
     "acc": "0001950047-26-003907",
-    "doc": "xsl144X01/primary_doc.xml",
-    "desc": ""
-   },
-   {
-    "form": "144",
-    "date": "2026-05-01",
-    "acc": "0001950047-26-003905",
     "doc": "xsl144X01/primary_doc.xml",
     "desc": ""
    }
